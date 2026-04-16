@@ -2,6 +2,7 @@
 
 "use strict";
 
+
 // This script initializes the database. You can set the environment variable
 // before running it (default: development). ie:
 // NODE_ENV=production node artifacts/db-reset.js
